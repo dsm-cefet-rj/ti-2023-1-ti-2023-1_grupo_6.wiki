@@ -1,3 +1,7 @@
+# Planejamento de Custos
+![image](https://user-images.githubusercontent.com/103267914/230745700-23172ef6-5976-4c71-9104-e88ace7e023e.png)
+
+
 # Controle de Qualidade
 A responsabilidade dos testes será dividida entre os gestores: <br>
 carlos - teste da entidade loja <br>
