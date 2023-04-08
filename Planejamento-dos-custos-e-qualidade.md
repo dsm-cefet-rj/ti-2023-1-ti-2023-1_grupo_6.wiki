@@ -1,5 +1,5 @@
 # Controle de Qualidade
-A responsabilidade dos testes será dividida entre os gestores:
+A responsabilidade dos testes será dividida entre os gestores: <br>
 carlos - teste da entidade loja
 rodrigo - teste da entidade cliente
 matheus - teste da entidade carrinho
