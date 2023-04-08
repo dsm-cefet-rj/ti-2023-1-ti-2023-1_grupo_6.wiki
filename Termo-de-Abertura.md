@@ -52,6 +52,10 @@ O pouco conhecimento das tecnologias que serão utilizadas pela organização e 
 
 ## 7. Cronograma de Marcos
 
+| Entrega Front-End  | 18/04/2023 |
+| ------------- | ------------- |
+| Entrega Back-end  | 27/06/2023  |
+
 
 7. Cronograma de Marcos
 7. Cronograma de Marcos
