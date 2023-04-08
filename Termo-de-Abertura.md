@@ -52,13 +52,33 @@ O pouco conhecimento das tecnologias que serão utilizadas pela organização e 
 
 ## 7. Cronograma de Marcos
 
-| Entrega Front-End  | 18/04/2023 |
+| Marco | Data |
 | ------------- | ------------- |
+| Entrega Front-End  | 18/04/2023 |
 | Entrega Back-end  | 27/06/2023  |
 
 
-7. Cronograma de Marcos
-7. Cronograma de Marcos
-7. Cronograma de Marcos
-7. Cronograma de Marcos
-7. Cronograma de Marcos
+## 8. Bussiness Case
+
+
+
+## 9. Lista de Stakeholders
+
+| Nome  | Papel no projeto |
+| ------------- | ------------- |
+| Cliente  | Pessoas que compram produtos ou utilizam dos serviços dos PetShops.  |
+| PetShops  | Organizações responsáveis pelo comércio dos produtos e serviços oferecidos na plataforma.  |
+| Fornecedores  | Emprezas que fornecem os produtos para os PetShops.  |
+| Pets | Pets que serão atendidos pelos PetShops.  |
+| Desenvolvedores do PetFast  | Equipe responsável por desenvolver o aplicativo.  |
+| Equipe de gerenciamentode projetos  | Equipe responsável por gerenciar e direcionar o projeto.  |
+
+## 10. Requisitos de Aprovação do Projeto
+
+Além da entrega no prazo especificado, um e-commerce necessita de proteger os dados, logo, é necessário que os dados dos cliente e dos petshops estejam devidamente protegidos e criptografados.Deverá ser verificado e avaliado o nível de qualidade dos produtos e serviços oferecidos pelos petshops.Por mais que o setor de e-commerce de pets ainda não sejadominante no Brasil, deverá ser avaliada a situação do mercado atual. 
+
+## 11. Critérios de Término do Projeto
+
+Estar com a Plataforma funcional contendo o Frontend e Backend completamente implementadoe todos os casos de uso funcionando corretamente. Aofinal do projeto deverá ser testado os requisitos do sistema. O PetFast deve obedecer à Lei Geral de Proteção de Dados e garantir que a seguranças das transações feitas na plataforma. 
+
+
