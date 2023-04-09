@@ -1,5 +1,5 @@
 # Planejamento de Custos
-![image](https://user-images.githubusercontent.com/103267914/230745700-23172ef6-5976-4c71-9104-e88ace7e023e.png)
+![image](https://user-images.githubusercontent.com/103267914/230747900-23d14cea-bf03-4f34-a696-7611184a6b9d.png)
 
 
 # Controle de Qualidade
