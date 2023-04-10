@@ -2,10 +2,10 @@
 ![image](https://user-images.githubusercontent.com/103267914/230747900-23d14cea-bf03-4f34-a696-7611184a6b9d.png)
 
 
-# Planejamento de Controle de Qualidade
+# Planejamento do Controle de Qualidade
 A responsabilidade dos testes será dividida entre os gestores para verificar o modelo das entidades e suas funcionalidades no back-end. <br>
 
-Além das entidades, todos os gestores ficarão responsáveis por testar a funcionalidade principal do site, responsividade e usabilidade. <br>
+Além das entidades, todos os gestores ficarão responsáveis por testar a funcionalidade principal do site (compras, cadastro de pets e usuarios), responsividade e usabilidade. <br>
 Ao encontrar problemas, será informado aos desenvolvedores e requisitado a sua resolução. <br>
 Reuniões on-line serão realizadas para debater sobre o andamento do projeto, problemas, esclarecer metas e o comportamento esperado do sistema para tal atividade.
 
