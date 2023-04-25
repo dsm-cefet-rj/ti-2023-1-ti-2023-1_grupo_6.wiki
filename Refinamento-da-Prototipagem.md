@@ -55,7 +55,7 @@
 
 ## Responsáveis por entidade
 
-* Gabriela Lacerda: Produto/Carrinho
+* Gabriela Lacerda: Produto/Pedidos 
 * Rafael Chagas: Consumidor
-* Isabele De Paula: Pedidos
+* Isabele De Paula: Carrinho
 * Caíque Morelli: Estabelecimento
