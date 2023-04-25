@@ -14,7 +14,7 @@
 | Ver Produto | | | | R |  |
 | Excluir Produto | | | | D | |
 | Criar Pedido | | | | | C |
-| Ver Pedido | | | | | R | 
+| Ver Pedido | | | R | | R | 
 | Excluir Pedido | | | | | D |
 
 ## Matriz Perfil X Funcionalidade
