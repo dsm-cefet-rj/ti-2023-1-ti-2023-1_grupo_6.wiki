@@ -40,13 +40,13 @@
 
 1. Criar Conta
 2. Ver Conta
-3. Criar Produto
+3. Criar Carrinho
 4. Ver Produto
-5. Criar Carrinho
+5. Criar Pedido 
 6. Ver Carrinho
-7. Criar Pedido
+7. Editar carrinho
 8. Ver Pedido
-9. Editar Carrinho
+9. Criar Produto
 10. Deletar Item do Carrinho
 10. Deletar Produto
 11. Deletar Pedido
