@@ -20,6 +20,7 @@ Primeiro o cliente se cadastra de acordo com o seu objetivo, caso seja um usuár
 * Manutenção do Pedido (3 casos de uso - CRD - Create, Read e Delete)
 * Manutenção da Conta do Consumidor (4 casos de uso - CRUD - Create, Read, Delete e Update)
 * Manutenção do da Conta do Estabelecimento (4 casos de uso - CRUD - Create, Read, Delete e Update)
+
 Total: 18 casos de uso
 
 ## Telas a projetar em HTML
