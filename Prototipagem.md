@@ -27,4 +27,4 @@ Total: 18 casos de uso
 Login do cliente, cadastro do cliente, login do estabelecimento, cadastro do estabelecimento, página inicial do cliente, carrinho, perfil do cliente, página inicial do estabelecimento, perfil do estabelecimento, página de adicionar produtos do estabelecimento, página de visualizar produtos do estabelecimento. 11 telas onde ocorre o processo de negócio principal do sistema, levando oresultado para o usuário/cliente.
 
 ## Protótipo das telas do fluxo principal
-
+[PetFast-Protótipo.pdf](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/files/11320492/PetFast-Prototipo.pdf)
