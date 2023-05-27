@@ -17,5 +17,16 @@ Status Report 27/05/2023
 
 Report Qualidade 27/05/2023
 
+* Problemas ao executar o projeto.
+* Problemas com o login (usuário não consegue logar)
+
+
+Report de comunicação
+| Data | Meio de comunicação | Motivo | Integrantes |
+| ------------- | ------------- |||
+| 27/05/2023  | 25/04/2023 |||
+|   |   |||
+
+
 Planilha: [Status Report](https://cefetrjbr-my.sharepoint.com/:x:/g/personal/04338582146_cefet-rj_br/EbG5HF4QeAxMpeD5033sM78BcA2PJ1JDsIU8TPW3p7YZyg)
 
