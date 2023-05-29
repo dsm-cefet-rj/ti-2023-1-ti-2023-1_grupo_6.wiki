@@ -27,9 +27,9 @@ Report Qualidade 27/05/2023
 
 Report de comunicação
 | Data | Meio de comunicação | Motivo | Integrantes |
-| ------------- | ------------- |||
-| 27/05/2023  | 25/04/2023 |||
-|   |   |||
+| ------------- | ------------- | ------------- | ------------- |
+| 27/05/2023  | Chat do Teams | Informações sobre o status report semanal. |Grupo PSW e Grupo GPTI|
+
 
 
 Planilha: [Status Report](https://cefetrjbr-my.sharepoint.com/:x:/g/personal/04338582146_cefet-rj_br/EbG5HF4QeAxMpeD5033sM78BcA2PJ1JDsIU8TPW3p7YZyg)
