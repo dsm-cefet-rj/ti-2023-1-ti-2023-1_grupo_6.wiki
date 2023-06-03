@@ -29,6 +29,9 @@ Report de comunicação
 | Data | Meio de comunicação | Motivo | Integrantes |
 | ------------- | ------------- | ------------- | ------------- |
 | 27/05/2023  | Chat do Teams | Informações sobre o status report semanal. |Grupo PSW e Grupo GPTI|
+| 27/05/2023  | Discord | Reunião sobre a tarefa semanal |Grupo GPTI|
+| 03/06/2023  | Chat do Teams | Informações sobre o status report semanal. |Grupo PSW e Grupo GPTI|
+| 03/06/2023  | Discord | Reunião sobre a tarefa semanal |Grupo GPTI|
 
 
 
