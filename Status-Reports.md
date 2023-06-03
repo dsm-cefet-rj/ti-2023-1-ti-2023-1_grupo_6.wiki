@@ -26,8 +26,9 @@
 
 ## Report Qualidade 27/05/2023
 
-* Problemas ao executar o projeto.
-* Problemas com o login (usuário não consegue logar)
+* 
+* 
+
 
 
 ## Report de comunicação
