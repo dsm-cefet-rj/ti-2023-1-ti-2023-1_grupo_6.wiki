@@ -11,21 +11,21 @@
 ![32](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/7ced25fa-77b5-4d9e-b274-996b55d9bd2e)
 ![33](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/c435bf64-58ca-400d-975e-5b52a9f1139c)
 
-Status Report 27/05/2023
+## Status Report 27/05/2023
 
 ![71](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/531fdc88-5fdd-4eee-9f8e-da07816084e5)
 ![72](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/ec5cc4eb-0851-4fe0-9939-56ca5dcaebac)
 ![73](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/58540ec1-11f9-49ab-9e89-edd63345af87)
 
+## Status Report 03/06/2023
 
-
-Report Qualidade 27/05/2023
+## Report Qualidade 27/05/2023
 
 * Problemas ao executar o projeto.
 * Problemas com o login (usuário não consegue logar)
 
 
-Report de comunicação
+## Report de comunicação
 | Data | Meio de comunicação | Motivo | Integrantes |
 | ------------- | ------------- | ------------- | ------------- |
 | 27/05/2023  | Chat do Teams | Informações sobre o status report semanal. |Grupo PSW e Grupo GPTI|
@@ -35,5 +35,5 @@ Report de comunicação
 
 
 
-Planilha: [Status Report](https://cefetrjbr-my.sharepoint.com/:x:/g/personal/04338582146_cefet-rj_br/EbG5HF4QeAxMpeD5033sM78BcA2PJ1JDsIU8TPW3p7YZyg)
+## Planilha: [Status Report](https://cefetrjbr-my.sharepoint.com/:x:/g/personal/04338582146_cefet-rj_br/EbG5HF4QeAxMpeD5033sM78BcA2PJ1JDsIU8TPW3p7YZyg)
 
