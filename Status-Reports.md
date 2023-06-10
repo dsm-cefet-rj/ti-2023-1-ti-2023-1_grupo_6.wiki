@@ -38,8 +38,6 @@
 
 ## Report Qualidade 27/05/2023
 <details>
-
-
 * 
 * 
 </details>
