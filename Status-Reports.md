@@ -38,10 +38,10 @@
 
 ## Report Qualidade 27/05/2023
 <details>
-O teste do frontend realizado com variáveis mockadas está 100%. 
-CRUD Produtos OK
-CRUD Estabelecimentos OK
-CRUD Carrinho OK
+O teste do frontend realizado com variáveis mockadas está 100%.  <br>
+CRUD Produtos OK <br>
+CRUD Estabelecimentos OK <br>
+CRUD Carrinho OK <br>
 
 </details>
 
