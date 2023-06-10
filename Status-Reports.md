@@ -38,7 +38,8 @@
 | 27/05/2023  | Discord | Reunião sobre a tarefa semanal |Grupo GPTI|
 | 03/06/2023  | Chat do Teams | Informações sobre o status report semanal. |Grupo PSW e Grupo GPTI|
 | 03/06/2023  | Discord | Reunião sobre a tarefa semanal |Grupo GPTI|
-
+| 10/06/2023  | Chat do Teams | Informações sobre o status report semanal. |Grupo PSW e Grupo GPTI|
+| 10/06/2023  | Discord | Reunião sobre a tarefa semanal |Grupo GPTI|
 
 
 ## Planilha: [Status Report](https://cefetrjbr-my.sharepoint.com/:x:/g/personal/04338582146_cefet-rj_br/EbG5HF4QeAxMpeD5033sM78BcA2PJ1JDsIU8TPW3p7YZyg)
