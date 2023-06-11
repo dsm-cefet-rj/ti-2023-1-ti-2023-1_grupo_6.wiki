@@ -34,6 +34,10 @@
 ## Status Report 10/06/2023
 <details>
 
+![91](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/8b4d5b5c-434f-4738-b963-e3f30144ffbc)
+![92](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/bb08549c-b070-47a6-acb6-3127c831915a)
+![93](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/5ae159c8-4e94-4f8a-8c25-f4c0a9b98108)
+
 </details>
 
 ## Report Qualidade 27/05/2023
