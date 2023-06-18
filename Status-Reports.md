@@ -60,6 +60,8 @@ CRUD Carrinho OK <br>
 | 03/06/2023  | Discord | Reunião sobre a tarefa semanal |Grupo GPTI|
 | 10/06/2023  | Chat do Teams | Informações sobre o status report semanal. |Grupo PSW e Grupo GPTI|
 | 10/06/2023  | Discord | Reunião sobre a tarefa semanal |Grupo GPTI|
+| 18/06/2023  | Chat do Teams | Informações sobre o status report semanal. |Grupo PSW e Grupo GPTI|
+| 18/06/2023  | Discord | Reunião sobre a tarefa semanal |Grupo GPTI|
 
 </details>
 
