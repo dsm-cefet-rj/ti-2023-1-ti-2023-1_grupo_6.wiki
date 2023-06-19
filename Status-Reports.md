@@ -40,6 +40,15 @@
 
 </details>
 
+## Status Report 18/06/2023
+<details>
+
+![10](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/7c530ea3-4f44-4d27-9f73-65d40aad18f7)
+![11](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/ae4f6c73-3d48-42d8-9923-b16176dc1041)
+![12](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/105185924/47c2f30e-4ca2-487b-8f16-e3a7b038bf46)
+
+</details>
+
 ## Report Qualidade 27/05/2023
 <details>
 O teste do frontend realizado com variáveis mockadas está 100%.  <br>
