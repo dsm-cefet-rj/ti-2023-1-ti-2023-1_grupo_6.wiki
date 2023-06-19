@@ -67,7 +67,7 @@ A tabela abaixo relaciona cada componente utilizado a sua respectiva responsabil
 
 Nome do componente (.js) | Responsabilidade
 -- | --
-app | Integra os componentes do backend ao banco de dados mongoose e define as rotas da aplicação
+app | Integra o sistema ao banco de dados MongoDB, inclui as rotas e inicializa o framework Express 
 carrinho | Componente utilizado adição e exclusão de produto(s) para compra, a partir das informações de usuário e produto 
 lojas | Componente utilizado para armazenar informações sobre o cadastro da loja, bem como nome, endereço, animais atendidos, contato e site
 lojasInfo | Componente utilizado para o gerenciamento das lojas (adição, remoção e atualização) das informações
