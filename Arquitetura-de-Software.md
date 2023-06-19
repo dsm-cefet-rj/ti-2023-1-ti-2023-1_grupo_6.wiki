@@ -1,6 +1,88 @@
 # Arquitetura
 ## Documentação as is
 
+### Introdução 
+O estilo arquitetural adotado no projeto Pet Fast é baseado em camadas, distribuindo recursos através da utilização do estilo cliente-servidor. 
+As camadas utilizadas são descritas em duas pastas: 
+* [back](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/tree/main/back)
+* [front](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/tree/main/front)
+
+### Frontend
+A estrutura geral de cada componente é uma pasta contendo o nome do componente, armazenando um arquivo index.js e um arquivo style.css. No entanto, uma pasta chamada estabelecimento dentro de componentes se apresenta como uma exceção a estrutura padrão vigente, contendo dois arquivos .js e dois arquivos .css.
+
+#### Tabela e Diagrama
+
+A tabela abaixo relaciona cada componente utilizado a sua respectiva responsabilidade: 
+<html>
+<body>
+<!--StartFragment-->
+
+Nome do Componente | Responsabilidade
+-- | --
+AddProducts | Componente para cadastro de produtos 
+AddSection | Componente para incorporação de uma nova seção de produtos 
+Birds | Componente utilizado para renderizar todos os produtos para pássaros 
+Carrinho | Componente utilizado para retornar ao usuário o total a ser pago no carrinho, captar o endereço de entrega e realizar a finalização da compra 
+Cats | Componente utilizado para renderizar todos os produtos para gatos 
+CompraFinalizada | Componente que mostra tela de confirmação de compra efetuada com sucesso e encaminha para o acompanhamento dos pedidos 
+consumerProfile | Componente que retorna informações de perfil do usuário. Além do mais, possibilita o deslogamento da conta e a exclusão da conta 
+Dogs | Componente utilizado para renderizar todos os produtos para cachorros 
+estabelecimento* | Componente utilizado para cadastro de estabelecimentos. Responsável pela renderização das informações do estabelecimento e dos produtos do estabelecimento 
+Header | Componente utilizado para renderizar o cabeçalho da home do site, possibilitando a navegação para outras páginas 
+HeaderLoja | Componente utilizado para renderizar o cabeçalho da tela da loja, possibilitando a navegação para outras páginas 
+Home | Tela de início do site 
+homeLoja | Tela de início da loja 
+Login | Componente para realização do login no site como usuário 
+LoginEstabelecimento | Componente para realização de login no site como estabelecimento 
+Lojas | Componente utilizado para renderizar informações da loja 
+menu | Componente responsivo utilizado para navegação para as telas de perfil, início e carrinho (mobile) 
+navbar | Componente responsável pela navegação entre as seções de produtos 
+OptionRegistration | Componente de seleção de registro de usuário ou registro de estabelecimento
+pedidoEmAndamento | Componente que renderiza todos os pedidos vigentes, contendo detalhes de cada pedido 
+pedidos | Componente que mostra o total do valor dos pedidos 
+Rabbit | Componente utilizado para renderizar todos os produtos para coelhos 
+storeOrders | Componente que renderiza todos os pedidos recebidos de alguma loja 
+storeProfile | Componente que renderiza informações do perfil da loja, possibilitando o deslogamento do site e a exclusão da conta
+UserRegistration | Componente responsável pelo registro dos usuários (não estabelecimento)  
+
+<!--EndFragment-->
+</body>
+</html>
+
+A imagem a seguir representa o diagrama de pacotes referente aos componentes da tabela:
+
+![diagrama de pacotes](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/95715418/8468e671-ae63-4e11-b66d-76d3ba58500c)
+
+[Link](https://lucid.app/lucidchart/6016ee75-4e1b-46aa-a167-ca47a35a5381/edit?viewport_loc=-322%2C-553%2C3025%2C1199%2C0_0&invitationId=inv_85986e74-4c17-498e-9b6e-0c0f8653d25d)
+
+### Backend
+Para o backend, foi criado o componente app.js a fim de definir as rotas e integrar o sistema ao banco de dados. Na pasta routes, encontram-se os componentes responsáveis pela manipulação dos dados dos usuários, produtos, lojas, pedidos e compra. Vale ressaltar que a integração do backend com o frontend ocorre através da API Axios.
+
+#### Tabela e Diagrama
+
+A tabela abaixo relaciona cada componente utilizado a sua respectiva responsabilidade: 
+<html>
+<body>
+<!--StartFragment-->
+
+Nome do componente (.js) | Responsabilidade
+-- | --
+app | Integra os componentes do backend ao banco de dados mongoose e define as rotas da aplicação
+carrinho | Componente utilizado adição e exclusão de produto(s) para compra, a partir das informações de usuário e produto 
+lojas | Componente utilizado para armazenar informações sobre o cadastro da loja, bem como nome, endereço, animais atendidos, contato e site
+lojasInfo | Componente utilizado para o gerenciamento das lojas (adição, remoção e atualização) das informações
+pedido | Componente utilizado para verificação de pedidos
+produtos | Componente utilizado para o gerenciamento dos produtos de determinada loja (adição, remoção, verificação e atualização)
+produtoInfo | Componente utilizado para atribuir o produto ao usuário e a loja
+usuario | Componente utilizado para gerenciamento (adição, remoção, atualização e verificação) de usuários
+
+<!--EndFragment-->
+</body>
+</html>
+
+A imagem a seguir representa o diagrama de pacotes referente aos componentes da tabela:
+
+![diagrama de pacotes - back](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/95715418/30d27fb4-3b21-4a30-a0c5-79d4b3e6fc70)
 
 ## Documentação to be
 
