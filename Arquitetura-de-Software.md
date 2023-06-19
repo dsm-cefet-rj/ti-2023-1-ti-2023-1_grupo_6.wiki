@@ -84,6 +84,8 @@ A imagem a seguir representa o diagrama de pacotes referente aos componentes da 
 
 ![diagrama de pacotes - back](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/95715418/30d27fb4-3b21-4a30-a0c5-79d4b3e6fc70)
 
+[Link](https://lucid.app/lucidchart/6a46366e-20c5-49f1-a8a0-4859a457d122/edit?viewport_loc=-331%2C-71%2C3037%2C1311%2C0_0&invitationId=inv_4b540bbe-6e3c-4601-890b-d08f2b5ead73)
+
 ## Documentação to be
 
 ### Introdução
