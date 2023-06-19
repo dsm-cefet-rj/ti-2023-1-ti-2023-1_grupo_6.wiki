@@ -95,7 +95,7 @@ Atualmente o projeto segue uma arquitetura em camadas e de cliente-servidor, rec
 * [Frontend](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/tree/main/front)
 
 ### Backend
-Segundo o conceito de Single-responsibility principle, no estado atual a pasta de Routes está sendo usado para mais funcionalidades do que o necessário, portanto, para o Backend, recomendamos a reorganização do código para um modelo com Controller, Model e Routes. sendo a responsabilidade de cada um as seguintes
+Segundo o conceito de Single-responsibility principle cada componente deve ter apenas uma função, no estado atual a pasta de Routes está sendo usado para mais funcionalidades do que o necessário, portanto, para o Backend, recomendamos a reorganização do código para um modelo com Controller, Model e Routes. sendo a responsabilidade de cada um as seguintes
 
 <html>
 <body>
