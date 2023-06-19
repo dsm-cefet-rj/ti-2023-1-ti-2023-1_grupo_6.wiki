@@ -51,7 +51,7 @@ UserRegistration | Componente responsável pelo registro dos usuários (não est
 
 A imagem a seguir representa o diagrama de pacotes referente aos componentes da tabela:
 
-![diagrama de pacotes](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/95715418/8468e671-ae63-4e11-b66d-76d3ba58500c)
+![diagrama de pacotes](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/95715418/8e8e17d8-33aa-40e8-bebf-5a40cc4588ee)
 
 [Link](https://lucid.app/lucidchart/6016ee75-4e1b-46aa-a167-ca47a35a5381/edit?viewport_loc=-322%2C-553%2C3025%2C1199%2C0_0&invitationId=inv_85986e74-4c17-498e-9b6e-0c0f8653d25d)
 
