@@ -129,7 +129,79 @@ Exemplo de reorganização de pastas:
 * Observer: Para um site de compras é essencial o uso de notificações para compradores e lojistas e o o padrão Observer é muito útil para isso pois ele observa um evento e quando ele acontece envia uma notificação para todos os observadores.
 
 ## Sugestões de uso de táticas para melhorar a Performance e Segurança da aplicação.
+### Performance
+Utilizamos a ferramenta [lighthouse](https://developers.google.com/web/tools/lighthouse) embutida no navegador [Google Chrome](https://www.google.com/chrome/browser/desktop/) para realizar os testes de performance na aplicação.
+
+Observação: como na data de entrega do trabalho o backend da aplicação não estava funcionando (como pode ser visto no canal do grupo em questão no teams), decidimos fazer os testes usando o backend mockado, ou seja, os resultados aqui mostrados **não coincidirão** com os resultados que seriam obtidos usando o lighthouse na aplicação final, com backend e banco de dados.
+
+Primeiramente o lighthouse foi utilizado no modo de navegação, que analisa o carregamento de uma única página.
+
+Esse modo tem como casos de uso:
+Obter uma pontuação do Lighthouse Performance e todas as métricas de desempenho.
+Avaliar os recursos de um Web App Progressivo.
+Analisar a acessibilidade imediatamente após o carregamento da página.
+
+Limitações do modo de navegação:
+Não é possível analisar envios de formulários ou transições de aplicativos de página única.
+Não é possível analisar o conteúdo que não está disponível imediatamente no carregamento da página.
+
+Rodando o lighthouse no modo de navegação (padrão), com o dispositivo sendo como mobile, foram coletadas as seguintes métricas:
+
+* First Contentful Paint (Primeira pintura de conteúdo): 2,3 s
+* Largest Contentful Paint (Maior pintura de conteúdo): 5,0 s
+* Total Blocking Time (Tempo total de bloqueio): 490 ms
+* Cumulative Layout Shift (Mudança cumulativa de layout): 0,014
+* Speed Index (Índice de velocidade): 2.3 s
+
+![Lighthouse](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/95715418/c426b069-5434-4fa2-a0fc-9959a0f6a117)
+
+Calculando a média dessas métricas usando cada uma seus respectivos pesos, chegamos no resultado final de 67 pontos de performance (sendo o máximo 100).
+
+Já rodando o lighthouse no modo de timespan, que analisou a performance com as interações do usuário durante um curto período de tempo (dessa vez como desktop, e não mobile), os resultados se mostraram um pouco mais promissores.
+
+Casos de uso no modo de timespan:
+
+Medir as mudanças de layout e o tempo de execução do JavaScript em um intervalo de tempo, incluindo interações.
+Descobrir oportunidades de performance para melhorar a experiência para páginas de longa duração e SPAs.
+
+Limitações do modo de timespan:
+
+Não fornece uma pontuação geral de desempenho.
+Não é possível analisar métricas de desempenho baseadas em momentos (por exemplo, maior pintura de conteúdo).
+Não é possível analisar problemas de estado da página (por exemplo, sem categoria de acessibilidade).
+
+De 24 pontos totais, nesse modo, a aplicação recebeu 18, o que dá 75% dos pontos totais.
+
+As métricas utilizadas foram:
+
+* Total Blocking Time (Tempo total de bloqueio): 80 ms
+* Cumulative Layout Shift (Mudança cumulativa de layout): 0,007
+* Interaction to Next Paint (Interação para a próxima pintura): 40 ms
+
+Nesse sentido, essas são algumas medidas que podem ser tomadas para melhorar a performance da aplicação segundo o diagnóstico do lighthouse no modo de navegação:
+
+* Eliminar recursos de bloqueio de renderização
+* Reduzir JavaScript não utilizado
+* Minificar Javascript (minificar é o processo de remover espaços em branco e qualquer código que não seja necessário para criar um arquivo de código menor, mas perfeitamente válido)
+
+
 ### Segurança
+Alguns possíveis problemas com relação à segurança foram encontrados na aplicação, a seguir está a lista deles e algumas sugestões de como resolvê-los.
 
-### Desempenho
+1. **Ataque de Força Bruta**
 
+    Como não há um numero máximo de tentativas na hora de logar com uma conta, uma pessoa mal intencionada pode procurar fazer o login na conta de outra pessoa através do uso de força bruta sem que nenhum mecanismo o detenha ou atrapalhe.
+
+    **Sugestão de resolução:**
+
+    Após um número X de tentativas erradas (5, por exemplo), permitir que haja mais uma tentativa apenas a partir de um certo tempo. Se continuarem as tentativas erradas, aumentar esse tempo ou mesmo bloquear a conta temporariamente.
+
+2. **Senha fraca**
+    
+    Segundo um teste, foi preciso apenas um caractere para criar uma senha para uma conta no PetFast. Permitir que um usuário consiga criar uma senha tão fraca é uma porta de entrada para que invasores consigam usar um ataque de força bruta e entrar em uma conta alheia.
+    
+    **Sugestões de resolução** (quanto mais sugestões forem acatadas, mais segura a aplicação ficará nesse ponto):
+    
+    * Colocar um número mínimo e um número máximo de caracteres para a criação de uma senha (Exemplo, 6 e 14). 
+    * Colocar como requisito para a criação de uma senha a presença de pelo menos um número e uma letra.
+    * Colocar como requisito para a criação de uma senha a presença de pelo menos uma letra maiúscula e uma letra minúscula.
