@@ -54,3 +54,4 @@ Abaixo, estão os testes de qualidade do frontend com variáveis locais.
 ## Tela inicial loja com produtos cadastrados
 ![pagina inicial com produtos cadastrados](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/8a346ed9-6b2f-402c-98ac-98ae16a440a6)
 
+Tirando alguns erros nos tipos dos inputs, o frontend está bem feito.
