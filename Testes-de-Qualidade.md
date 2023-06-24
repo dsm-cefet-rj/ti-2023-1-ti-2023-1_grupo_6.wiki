@@ -28,33 +28,29 @@ Abaixo, estão os testes de qualidade do frontend com variáveis locais.
 
 
 ## Carrinho
-![carrinho](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/59a087f7-9871-4913-8737-78a80e0c200f)
+![carrinho](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/2a0bce72-cb1c-41f5-bbc6-3ef331f7f722)
+
 
 
 ## Perfil
-![perfil](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/9dc59ef8-b81c-44b8-ab6d-1874dac4d8f9)
-
+![perfil](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/70897fc3-61c7-41fd-8b6d-b768a62ac222)
 
 ## Cadastro loja(estabelecimento)
-![cadastro loja(estabelecimento)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/782a155f-7a1e-448c-92df-23610832a214)
+![cadastro loja(estabelecimento)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/3515a6ba-0988-4297-b170-1d814582e52b)
 
 
 ## Login loja
-![loginloja(estabelecimento)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/38ba83b4-8316-4d03-8f76-b520be765bd4)
+![loginloja(estabelecimento)](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/c93a2352-a5d1-48b7-bc73-b05d55c3956f)
 
 
 ## Página inicial loja
-![pagina inicial loja](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/8718e5ea-2ef9-4eb9-8817-363cf8e2d11f)
+![pagina inicial loja](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/d72ad3d6-4f2b-4d14-bbcb-0d76e2e02372)
 
 
 ## Cadastro produto 
-![cadastro produto estabelecimento](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/1b119ea1-326b-415c-a90a-9dd9f68c21f3)
+![produtos loja](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/5fe207ec-c350-451e-97f4-b3679b0e3672)
 
 
 ## Tela inicial loja com produtos cadastrados
-![tela inicial loja com produtos](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/0b383bce-a521-4c6f-a89a-3b084d45bd32)
-
-
-##Produtos loja
-![produtos loja](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/39a187f8-e9cf-4fc9-908e-d7aeef64cfeb)
+![pagina inicial com produtos cadastrados](https://github.com/dsm-cefet-rj/ti-2023-1-ti-2023-1_grupo_6/assets/103267914/8a346ed9-6b2f-402c-98ac-98ae16a440a6)
 
